@@ -37,17 +37,15 @@ Semester: Fall 2026
 
 ## AI Assistance
 
-ChatGPT assisted with code generation, documentation,
+ai assist with code generation, 
 technical guidance, and repository organization.
 
 ## Individual Reflection
 
-[Add your own reflection here.]
-
+Project was noted with tech challenges Jetstream 2
 ## Team Contributions
-
-[Add partner information if applicable.]
+McDonald, Micah
 
 ## Student Signature
 
-[Review and sign before submission.]
+Brandi Hancock
